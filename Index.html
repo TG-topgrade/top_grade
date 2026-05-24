@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css"/>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="syyle.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Exo+2:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+  html{
+    scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+
+    background:
+    radial-gradient(circle at top,
+    rgba(255, 230, 0, 0.18),
+    transparent 35%),
+
+    radial-gradient(circle at bottom,
+    rgba(255, 200, 0, 0.12),
+    transparent 40%),
+
+    linear-gradient(
+    135deg,
+    #050505,
+    #0b0b0b,
+    #111
+    );
+
+    background-attachment: fixed;
+}
+
+body::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background:
+    repeating-linear-gradient(
+    90deg,
+    transparent,
+    transparent 120px,
+    rgba(255,255,0,0.03) 121px
+    );
+
+    pointer-events: none;
+}
+
+.top{
+    background-color: black;
+    inset: 0;
+    min-height: 100vh;
+}
+
+.logo{
+    width: 90px;
+    max-width: 100%;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+}
+
+.nav{
+    list-style: none;
+    display: flex;
+    gap: 77px;
+    padding: 0;
+    margin: 0;
+    align-items: center;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(243, 243, 42);
+    padding: 3px;
+    border-bottom: 2px solid transparent;
+    transition: 0.5s;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.nav a:hover{
+    border-bottom: 2px solid rgb(243, 243, 42);
+}
+
+main{
+    padding-top: 120px;
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.b{
+    color: white;
+    font-size: clamp(24px, 6vw, 35px);
+}
+
+.t{
+    color: rgb(234, 234, 42);
+    font-size: clamp(38px, 8vw, 55px);
+}
+
+.p{
+    color: white;
+    font-size: clamp(24px, 6vw, 35px);
+    margin-bottom: 70px;
+}
+
+button{
+    background: linear-gradient(135deg,#d9e010,#FFB300);
+    color: #111;
+    font-family: 'Orbitron', sans-serif;
+
+    padding: 24px 32px;
+
+    border: none;
+    border-radius: 14px;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: .3s ease;
+
+    box-shadow:
+    0 10px 25px rgba(255,193,7,.25);
+}
+
+button:hover{
+    transform: translateY(-3px);
+
+    box-shadow:
+    0 15px 35px rgba(224, 236, 8, 0.35);
+}
+
+.serv{
+    background-color: black;
+    min-height: auto;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 80px;
+}
+
+#serv{
+    scroll-margin-top: 100px;
+}
+
+h2{
+    font-family: 'Orbitron', sans-serif;
+    color: rgb(234, 234, 42);
+    font-size: 40px;
+    padding: 30px;
+}
+
+.oo{
+    margin-top: 180px;
+    margin-bottom: 20PX;
+}
+.tg-scroll{
+    width: 100%;
+    overflow: hidden;
+    background: #f5d547;
+    padding: 12px 0;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid rgba(0,0,0,0.2);
+    position: relative;
+    z-index: 5;
+}
+
+.tg-track{
+    width: max-content;
+    display: flex;
+    gap: 50px;
+    color: black;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    animation: tgMove 25s linear infinite;
+    white-space: nowrap;
+    font-family: 'Exo 2', sans-serif;
+}
+
+.tg-scroll::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(245,213,71,1) 0%,
+        rgba(245,213,71,0.7) 50%,
+        rgba(245,213,71,1) 100%
+    );
+    opacity: .4;
+    pointer-events: none;
+}
+
+@keyframes tgMove{
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-50%);
+    }
+}
+
+.onee,
+.twoo,
+.threee,
+.fourr,
+.fivee,
+.sixx,
+.sevenn,
+.eightt,
+.ninee,
+.tenn,
+.elevenn{
+
+    width: 90%;
+    max-width: 800px;
+
+    height: 135px;
+
+    background-color: rgba(0, 0, 0, 0.7);
+    background-blend-mode: darken;
+
+    display: flex;
+
+    border: 5px solid rgb(234, 234, 42);
+
+    border-radius: 25px;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 5px;
+
+    margin-top: 30px;
+}
+
+.onee{
+    background-image: url("https://i.ibb.co/cSDJQs7t/93da0af8682177717582a2d141444423.jpg");
+}
+
+.twoo{
+    background-image: url("https://i.ibb.co/W4QJBL6h/62027c460f2cbb60ed8fe8d40af31a00.jpg");
+}
+
+.threee{
+    background-image: url(https://i.ibb.co/cKhsTTRn/671b0d66e9c2c3706e8b4d464985df29-2.jpg);
+}
+
+.fourr{
+    background-image: url("https://i.ibb.co/xS0sXYkc/7ab7c4a2f417ab4566710ff58d67ad23.jpg");
+}
+
+.fivee{
+    background-image: url(https://i.ibb.co/jZsWqTwd/2783ca7a78660931a4f9340c6894ece5-2.jpg);
+}
+.sixx {
+    background-image: url(https://i.ibb.co/VpvnV2xk/f2352853271460eb6b0c2005ac63036e-webp.webp);
+}
+.sevenn {
+    background-image:url(https://i.ibb.co/vxWGDy3L/5b90c6505c3e01a7adbc5d5094e8eb5c-3.jpg);
+}
+.eightt {
+    background-image:url(https://i.ibb.co/PsJ36FR3/6dec6b0678820e4c8043ab7ee9f2f7ab-3.jpg) ;
+}
+.ninee {
+    background-image:url(https://i.ibb.co/qF2r24pw/cc426e863461cc3d44e8153c0a8e568b.jpg) ;
+}
+.tenn {
+    background-image:url(https://i.ibb.co/kgKSdTgK/207f9cff6f0ff773d6c699b53cc705b0-2.jpg) ;
+}
+.elevenn {
+    background-image:url(https://i.ibb.co/qLGvXxZS/602f096d5a8e313e013a6b2250a55919-2.jpg) ;
+}
+
+h3{
+    font-family: 'Exo 2', sans-serif;
+    font-size: 35px;
+    color: white;
+    text-align: center;
+}
+
+.top{
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+    background:
+    linear-gradient(to bottom, rgba(0,0,0,0.45), rgba(0,0,0,0.92)),
+    radial-gradient(circle at 20% 20%, rgba(255, 208, 0, 0.15), transparent 30%),
+    radial-gradient(circle at 80% 30%, rgba(255, 196, 0, 0.10), transparent 25%),
+    #000;
+}
+
+.top::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background:
+    repeating-linear-gradient(
+        115deg,
+        transparent 0px,
+        transparent 90px,
+        rgba(255, 208, 0, 0.07) 91px,
+        rgba(255, 208, 0, 0.18) 93px,
+        transparent 95px,
+        transparent 180px
+    );
+
+    opacity: .9;
+    filter: blur(.5px);
+    z-index: 1;
+}
+
+.top::after{
+    content: "";
+    position: absolute;
+    left: -10%;
+    bottom: -120px;
+    width: 120%;
+    height: 420px;
+
+    background:
+    radial-gradient(
+        ellipse at center,
+        rgba(0,0,0,0.00) 0%,
+        rgba(0,0,0,0.25) 35%,
+        rgba(0,0,0,0.60) 60%,
+        rgba(0,0,0,0.95) 100%
+    );
+
+    filter: blur(45px);
+    opacity: 1;
+
+    z-index: 3;
+    pointer-events: none;
+}
+
+.top .fog{
+    position: absolute;
+    bottom: -60px;
+    left: -20%;
+    width: 140%;
+    height: 220px;
+
+    background:
+    radial-gradient(
+        ellipse at center,
+        rgba(0,0,0,0.05) 0%,
+        rgba(0,0,0,0.35) 50%,
+        rgba(0,0,0,0.85) 100%
+    );
+
+    filter: blur(70px);
+    opacity: .9;
+
+    animation: fogMove 8s ease-in-out infinite alternate;
+
+    z-index: 2;
+    pointer-events: none;
+}
+
+@keyframes fogMove{
+    from{
+        transform: translateX(-20px);
+    }
+
+    to{
+        transform: translateX(20px);
+    }
+}
+
+.top > *{
+    position: relative;
+    z-index: 5;
+}
+
+.about{
+    background: #000;
+    padding: 120px 10%;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.about-title{
+    flex: 1;
+    min-width: 280px;
+    margin-left: 40px;
+}
+
+.about-title h2{
+    font-size: 65px;
+    color: #f5d547;
+    font-family: 'Orbitron', sans-serif;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+/*
+.about-line{
+    width: 340px;
+    height: 4px;
+    background: #f5d547;
+    margin-left: 13px;
+    box-shadow:
+    0 0 10px #f5d547,
+    0 0 30px #f5d547;
+}
+*/
+.about-box{
+    flex: 1;
+    min-width: 300px;
+
+    background: rgba(255,255,255,0.03);
+
+    border: 1px solid rgba(245,213,71,0.25);
+
+    backdrop-filter: blur(10px);
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    box-shadow:
+    0 0 40px rgba(245,213,71,0.08);
+}
+
+.about-box p{
+    color: #ddd;
+    line-height: 2;
+    font-size: 17px;
+    font-family: 'Exo 2', sans-serif;
+}
+
+.about::before{
+    content: "";
+
+    position: absolute;
+
+    right: 10%;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 250px;
+    height: 250px;
+
+    background: rgba(245,213,71,0.08);
+
+    border-radius: 50%;
+
+    filter: blur(120px);
+
+    pointer-events: none;
+}
+
+.ho {
+    margin-left: 45px;
+    margin-bottom: 5px;
+} 
+
+.tg {
+    margin-left: 40px;
+    color: #06b1ba;
+}
+
+.creator{
+    margin-top: 35px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-end;
+}
+
+.creator span{
+    color: #777;
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 8px;
+
+    font-family: 'Exo 2', sans-serif;
+}
+
+.creator a{
+    text-decoration: none;
+
+    color: #f5d547;
+
+    font-family: 'Orbitron', sans-serif;
+
+    font-size: 15px;
+
+    letter-spacing: 2px;
+
+    transition: .3s ease;
+}
+
+.creator a:hover{
+    color: white;
+
+    text-shadow:
+    0 0 10px #f5d547,
+    0 0 25px #f5d547;
+
+    transform: translateY(-2px);
+}
+
+.how{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 120px 10%;
+    background: #000;
+    gap: 80px;
+}
+
+.how-title{
+    flex: 1;
+    min-width: 280px;
+    margin-left: 40px;
+}
+
+.how-title h2{
+    font-size: 65px;
+    color: #f5d547;
+    font-family: 'Orbitron', sans-serif;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    padding: 0;
+}
+/*
+.how-line{
+    width: 340px;
+    height: 4px;
+    background: #f5d547;
+    margin-left: 13px;
+    box-shadow:
+    0 0 10px #f5d547,
+    0 0 30px #f5d547;
+}
+*/
+.how-box{
+    flex: 1;
+    min-width: 300px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(245,213,71,0.25);
+    backdrop-filter: blur(10px);
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow:
+    0 0 40px rgba(245,213,71,0.08);
+}
+
+.how-box p{
+    color: white;
+
+    font-size: 22px;
+
+    line-height: 2;
+
+    font-family: 'Exo 2', sans-serif;
+
+    margin-bottom: 40px;
+}
+
+.video-btn{
+    width: fit-content;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    padding: 18px 30px;
+
+    border-radius: 18px;
+
+    border: 2px solid rgba(255,225,74,.4);
+
+    text-decoration: none;
+
+    color: #ffe14a;
+
+    margin-left: 130px;
+
+    font-family: 'Orbitron', sans-serif;
+
+    transition: .3s;
+}
+
+.video-btn:hover{
+    transform: translateY(-4px);
+
+    box-shadow:
+    0 0 25px rgba(255,225,74,.2);
+}
+
+.play-icon{
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    background: #fff7b0;
+
+    color: black;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.you{
+    color: rgb(234, 234, 42);
+
+    text-align: center;
+
+    font-family: 'Orbitron', sans-serif;
+
+    font-size: clamp(35px, 6vw, 60px);
+
+    margin-top: 30px;
+    margin-bottom: 100px;
+
+    padding: 0 20px;
+}
+
+@media (max-width: 768px){
+
+    nav{
+        padding: 10px 15px;
+    }
+
+    .nav{
+        gap: 20px;
+    }
+
+    h3{
+        font-size: 22px;
+    }
+
+    h2{
+        font-size: 30px;
+    }
+
+    button{
+        padding: 18px 24px;
+    }
+
+    /* ABOUT */
+
+    .about{
+        padding: 90px 25px;
+    }
+
+    .about-container{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 50px;
+    }
+
+    .about-title{
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .about-title h2{
+        font-size: 48px;
+        text-align: center;
+    }
+
+    .about-line{
+        width: 180px;
+        margin: 25px auto 0;
+    }
+
+    .about-box{
+        width: 100%;
+        padding: 25px;
+        box-sizing: border-box;
+    }
+
+    .about-box p{
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+    /* HOW */
+
+    .how{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+
+        padding: 90px 25px;
+
+        gap: 50px;
+    }
+
+    .how-title{
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .how-title h2{
+        font-size: 48px;
+        text-align: center;
+    }
+
+    .how-line{
+        width: 180px;
+        margin: 25px auto 0;
+    }
+
+    .how-box{
+        width: 100%;
+        padding: 25px;
+        box-sizing: border-box;
+    }
+
+    .how-box p{
+        font-size: 16px;
+        line-height: 1.9;
+    }
+
+    .video-btn{
+        margin: auto;
+    }
+
+}
+.show {
+    color: #000;
+}
+.footer {
+    background: #e8e63a;
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.footer h2 {
+    font-size: 55px;
+    color: black;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+.footer p {
+    font-size: 20px;
+    color: #222;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 30px;
+}
+
+.social-icons a {
+    width: 70px;
+    height: 70px;
+    background: black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: 0.4s;
+    font-size: 32px;
+    color: #e8e63a;
+}
+
+.social-icons a:hover {
+    transform: translateY(-8px);
+}
+
+.footer::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 120px;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.35), transparent);
+    pointer-events: none;
+}
+.onee,
+.twoo,
+.threee,
+.fourr,
+.fivee,
+.sixx,
+.sevenn,
+.eightt,
+.ninee,
+.tenn,
+.elevenn{
+    transition: .35s ease;
+}
+
+.onee:hover,
+.twoo:hover,
+.threee:hover,
+.fourr:hover,
+.fivee:hover,
+.sixx:hover,
+.sevenn:hover,
+.eightt:hover,
+.ninee:hover,
+.tenn:hover,
+.elevenn:hover{
+
+    transform: translateY(-8px) scale(1.02);
+
+    box-shadow:
+    0 0 35px rgba(255,225,0,.18);
+}
+.footer{
+    position: relative;
+    overflow: hidden;
+}
+::selection {
+color: rgb(234, 234, 42);
+  background: gray;
+}
+</style>
+
+
+</head>
+ 
+<body>
+
+<section class="top" id="home">
+
+<nav>
+
+<img src="https://i.ibb.co/Q3ggQfqR/1000140733.png" alt="TOP GRADE Logo" class="logo">
+
+<ul class="nav">
+<li><a href="#home">HOME</a></li>
+<li><a href="#serv">SERVICES</a></li>
+<li><a href="#about">ABOUT US</a></li>
+</ul>
+
+</nav>
+
+<main>
+<h1 class="b">BUILD</h1>
+<h1 class="t">TOP GRADE</h1>
+<h1 class="p">PROJECT</h1>
+<button>
+  <a href="#serv" class="show">SHOW SERVICES</a>
+</button>
+</main>
+
+</section>
+
+<div class="tg-scroll">
+  <div class="tg-track">
+    TOP GRADE SERVICES ● PROGRAMMING ● DIGITAL DESIGN ● ONLINE EDUCATION ● DIGITAL MARKETING ● AI & MACHINE LEARNING ● VIDEO & ANIMATION ● BUSINESS ● VOICE OVER ● WRITING & TRANSLATION ● DATA ● DAILY LIFE ●
+  </div>
+</div>
+
+<section class="serv">
+
+<h2 class="oo" id="serv">OUR SERVICES</h2>
+
+<hr style="width: 1200px;">
+
+<a class="onee" href=""><div class="one"><h3>PROGRAMMING</h3></div></a>
+<a class="twoo" href=""><div class="two"><h3>DIGITAL DESIGN</h3></div></a>
+<a class="threee" href=""><div class="three"><h3>ONLINE EDUCATION</h3></div></a>
+<a class="fourr" href=""><div class="four"><h3>DIGITAL MARKETING</h3></div></a>
+<a class="fivee" href=""><div class="five"><h3>AI & MACHINE LEARNING</h3></div></a>
+<a class="sixx" href=""><div class="six"><h3>VIDEO & ANIMATION</h3></div></a>
+<a class="sevenn" href=""><div class="seven"><h3>BUSINESS</h3></div></a>
+<a class="eightt" href=""><div class="eight"><h3>VOICE OVER</h3></div></a>
+<a class="ninee" href=""><div class="nine"><h3>WRITING & TRANSLATION</h3></div></a>
+<a class="tenn" href=""><div class="ten"><h3>DATA</h3></div></a>
+<a class="elevenn" href=""><div class="eleven"><h3>DAILY LIFE</h3></div></a>
+
+</section>
+
+<section class="about" id="about">
+<h2 class="you">ABOUT US</h2>
+
+<hr>
+<div class="about-container">
+
+  <div class="about-title">
+    <h2>WHAT IS TOP GRADE</h2>
+    <div class="about-line"></div>
+  </div>
+
+  <div class="about-box">
+    <p>
+      TOP GRADE is a modern freelance platform built to deliver premium digital services with speed, quality, and trust.
+      Using AI-powered matching, clients are connected with the most suitable professionals based on their exact needs.
+      Every expert on the platform is carefully selected through strict review and evaluation processes to ensure high-quality results.
+    </p>
+    <div class="creator">
+      <span>CREATED BY</span>
+      <a>MR / TG</a>
+    </div>
+  </div>
+
+</div>
+
+</section>
+
+<section class="how">
+
+<div class="how-title">
+  <h2 style="margin-left: 40px;">HOW IT<br>WORKS</h2>
+  <div class="how-line"></div>
+</div>
+
+<div class="how-box">
+  <p>
+    TOP GRADE uses AI-powered matching to connect clients with the most suitable professionals based on quality, speed, and project requirements.
+    Every request is analyzed intelligently to deliver a faster and more reliable freelance experience.
+  </p>
+  <a href="" class="video-btn">
+    <span class="play-icon">▶</span>
+    WATCH VIDEO
+  </a>
+</div>
+
+</section>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+document.querySelectorAll(
+".onee,.twoo,.threee,.fourr,.fivee,.sixx,.sevenn,.eightt,.ninee,.tenn,.elevenn,.about-box,.how-box,.video-btn"
+).forEach((el)=>{
+    el.setAttribute("data-aos","fade-up");
+});
+
+
+AOS.init({
+    duration: 1000,
+    once: false,
+    offset: 80
+});
+</script>
+<footer class="footer">
+    <h2>TOP GRADE</h2>
+    <p>FOLLOW US HERE</p>
+
+    <div class="social-icons">
+        <a href="https://www.youtube.com/@TOP_GRADE_SHOP" target="_blank">
+            <i class="fa-brands fa-youtube"></i>
+        </a>
+
+        <a href="https://tiktok.com/@_top_grade_" target="_blank">
+            <i class="fa-brands fa-tiktok"></i>
+        </a>
+
+        <a href="https://whatsapp.com/channel/0029Vb82sHa30LKJ010TVI19" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+</footer>
+</body>
+  </html>
